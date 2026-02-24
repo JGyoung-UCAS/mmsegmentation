@@ -1,0 +1,168 @@
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launch.py:181: FutureWarning: The module torch.distributed.launch is deprecated
+and will be removed in future. Use torchrun.
+Note that --use-env is set by default in torchrun.
+If your script expects `--local-rank` argument to be set, please
+change it to read from `os.environ['LOCAL_RANK']` instead. See 
+https://pytorch.org/docs/stable/distributed.html#launch-utility for 
+further instructions
+
+  warnings.warn(
+[2026-02-23 14:57:06,249] torch.distributed.run: [WARNING] 
+[2026-02-23 14:57:06,249] torch.distributed.run: [WARNING] *****************************************
+[2026-02-23 14:57:06,249] torch.distributed.run: [WARNING] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+[2026-02-23 14:57:06,249] torch.distributed.run: [WARNING] *****************************************
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/cuda/__init__.py:611: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/cuda/__init__.py:611: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/cuda/__init__.py:611: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 104, in <module>
+    main()
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 372, in __init__
+    self.setup_env(env_cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 675, in setup_env
+    init_dist(self.launcher, **dist_cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/dist/utils.py", line 85, in init_dist
+/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/cuda/__init__.py:611: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+    _init_dist_pytorch(backend, init_backend=init_backend, **kwargs)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/dist/utils.py", line 130, in _init_dist_pytorch
+    torch.cuda.set_device(local_rank)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/cuda/__init__.py", line 404, in set_device
+    torch._C._cuda_setDevice(device)
+RuntimeError: CUDA error: invalid device ordinal
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 104, in <module>
+    main()
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 372, in __init__
+    self.setup_env(env_cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 681, in setup_env
+    broadcast(timestamp)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/dist/dist.py", line 312, in broadcast
+Traceback (most recent call last):
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 104, in <module>
+    main()
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 372, in __init__
+    self.setup_env(env_cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 681, in setup_env
+    broadcast(timestamp)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/dist/dist.py", line 312, in broadcast
+Traceback (most recent call last):
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 104, in <module>
+    main()
+  File "/data2/yangjiangang/fork_code/mmsegmentation/tools/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 372, in __init__
+    self.setup_env(env_cfg)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/runner/runner.py", line 681, in setup_env
+    broadcast(timestamp)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/mmengine/dist/dist.py", line 312, in broadcast
+    torch_dist.broadcast(data_on_device, src, group)    
+torch_dist.broadcast(data_on_device, src, group)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/c10d_logger.py", line 47, in wrapper
+      File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/c10d_logger.py", line 47, in wrapper
+torch_dist.broadcast(data_on_device, src, group)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/c10d_logger.py", line 47, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py", line 1906, in broadcast
+    return func(*args, **kwargs)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py", line 1906, in broadcast
+    return func(*args, **kwargs)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py", line 1906, in broadcast
+    work = default_pg.broadcast([tensor], opts)
+torch.distributed.DistBackendError: NCCL error in: ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1333, unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.18.6
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+nvmlDeviceGetHandleByIndex(1) failed: Unknown Error
+        work = default_pg.broadcast([tensor], opts)work = default_pg.broadcast([tensor], opts)
+
+torch.distributed.torch.distributedDistBackendError.: DistBackendErrorNCCL error in: ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1333, unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.18.6
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+nvmlDeviceGetHandleByIndex(1) failed: Unknown Error: 
+NCCL error in: ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1333, unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.18.6
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+nvmlDeviceGetHandleByIndex(1) failed: Unknown Error
+[2026-02-23 14:57:11,259] torch.distributed.elastic.multiprocessing.api: [ERROR] failed (exitcode: 1) local_rank: 0 (pid: 1236264) of binary: /data1/yangjiangang/anaconda3/envs/openmmlab/bin/python
+Traceback (most recent call last):
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launch.py", line 196, in <module>
+    main()
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launch.py", line 192, in main
+    launch(args)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launch.py", line 177, in launch
+    run(args)
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/run.py", line 797, in run
+    elastic_launch(
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/yangjiangang/anaconda3/envs/openmmlab/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 264, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-02-23_14:57:11
+  host      : amax
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1236265)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-02-23_14:57:11
+  host      : amax
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1236266)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-02-23_14:57:11
+  host      : amax
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1236267)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-02-23_14:57:11
+  host      : amax
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1236264)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
